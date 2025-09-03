@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8"
+    <img src="http://www.w3.org/Icons/valid-xhtml10" alt="你瞅啥" />
+     <h1>我的第一个标题</h1>
+     <p>我的第一个段落。</p>
+     <h2>傻逼</h2>
+
+</head>
+<body>
+       <a href="https://m.bilibili.com/">
+            <img src="/storage/emulated/0/Pictures/bili/1755002507311.png" width="720" height="720" alt="忘了" title="好看"/>
+       </a>
+    </body>
+</html>
